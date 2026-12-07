@@ -1,7 +1,7 @@
 name = "ArtyHill"
 uuid = "9561cf31-d558-4ff1-bdb4-eb3884fff68b"
-authors = ["Rainer Rodrigues"]
 version = "0.1.0"
+authors = ["Rainer Rodrigues"]
 
 [deps]
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
@@ -26,15 +26,15 @@ ArtyHillStaticCompilerExt = ["StaticCompiler", "StaticTools"]
 ArtyHillVeriJulExt = "VeriJul"
 
 [compat]
-Aqua = "0.8"
 AllocCheck = "0.2.8"
+Aqua = "0.8"
 DiscretePIDs = "1"
 JuliaC = "0.3"
 KaosCleaner = "0.7"
 Libdl = "1"
 Preferences = "1.4"
 StaticArrays = "1.9"
-StaticCompiler = "0.7.6"
+StaticCompiler = "0.7.6, 0.8"
 StaticTools = "0.9.2"
 Test = "1"
 VeriJul = "0.1, 0.2"
